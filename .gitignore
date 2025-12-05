@@ -1,0 +1,166 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# ============================================
+# Dependencies
+# ============================================
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+package-lock.json
+
+# ============================================
+# Testing
+# ============================================
+/coverage
+*.test.js.snap
+.nyc_output
+
+# ============================================
+# Next.js
+# ============================================
+/.next/
+/out/
+.next/cache
+
+# ============================================
+# Production
+# ============================================
+/build
+/dist
+
+# ============================================
+# Environment Variables
+# ============================================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env*.local
+
+# Keep example files
+!.env.example
+
+# ============================================
+# Database
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+/drizzle
+/migrations/*.sql
+# Keep schema and config
+!drizzle.config.ts
+!lib/db/schema.ts
+
+# ============================================
+# Logs
+# ============================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# ============================================
+# Operating System Files
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================
+# IDEs and Editors
+# ============================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+.history/
+.windsurf/*
+!.windsurf/rules/
+
+# ============================================
+# Certificates and Security
+# ============================================
+*.pem
+*.key
+*.cert
+*.crt
+
+# ============================================
+# TypeScript
+# ============================================
+*.tsbuildinfo
+next-env.d.ts
+
+# ============================================
+# Deployment
+# ============================================
+.vercel
+.netlify
+.firebase
+
+# ============================================
+# AI/ML & Data Files
+# ============================================
+# Uploaded datasets
+/public/uploads/
+/uploads/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+# Keep example/test data
+!**/test_data.csv
+!**/sample*.csv
+
+# Model files
+*.h5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# LangChain/LangGraph cache
+.langchain/cache/
+.langgraph/checkpoints/
+langchain.db
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+.cache/
+.temp/
+tmp/
+
+# ============================================
+# Documentation Build
+# ============================================
+/docs/.vitepress/cache
+/docs/.vitepress/dist
